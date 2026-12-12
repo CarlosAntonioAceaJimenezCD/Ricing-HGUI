@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python)](https://www.python.org/)
 [![GTK4](https://img.shields.io/badge/GTK-4.24-libadwaita-1.10?logo=gtk)](https://gtk.org/)
 [![Hyprland](https://img.shields.io/badge/Hyprland-0.57.2-111827?logo=linux)](https://hyprland.org/)
-[![Docs](https://img.shields.io/badge/docs-18%20archivos-brightgreen)](investigacion/)
+[![Docs](https://img.shields.io/badge/docs-21%20archivos-brightgreen)](investigacion/)
 [![Fuentes](https://img.shields.io/badge/fuentes-49%20archivadas-yellow)](sources/)
 [![Web archive](https://img.shields.io/badge/web%20archive-744%20p%C3%A1ginas-orange)](archivo-web/INDICE.md)
 
@@ -133,6 +133,8 @@ seguridad. El prototipo no pide root, no guarda tokens y excluye secretos de los
 | 05–09 | [Color](investigacion/05-sistema-de-colores.md) · [Tipografía](investigacion/06-tipografia.md) · [Iconos](investigacion/07-iconos-y-cursores.md) · [Animaciones](investigacion/08-animaciones-y-efectos.md) · [Wallpapers](investigacion/09-wallpapers-y-generative-theming.md) | Diseño |
 | 10–13 | [Dotfiles](investigacion/10-dotfiles-y-gestion.md) · [Comunidad](investigacion/11-comunidad-y-recursos.md) · [Hoja de ruta](investigacion/12-hoja-de-ruta-personalizada.md) · [Glosario](investigacion/13-glosario.md) | Práctica |
 | 14–17 | [Herramientas GUI](investigacion/14-herramientas-gui-de-ricing.md) · [Crear tu GUI](investigacion/15-crear-tu-propia-gui.md) · [Archivo web](investigacion/16-archivo-web-oficial.md) · [Inventario de opciones](investigacion/17-inventario-de-opciones.md) · [Áreas de personalización](investigacion/18-areas-de-personalizacion.md) | Extensión |
+| 19–20 | [Integrar TUI](investigacion/19-integrar-tui.md) · [Decisión de ricing](investigacion/20-decision-de-ricing.md) | Práctica y decisión |
+| 21 | [Lógica Quickshell](investigacion/21-logica-quickshell.md) | Migración y lecciones aprendidas |
 
 Índices: [fuentes](sources/) · [archivo web](archivo-web/INDICE.md) ·
 [configuración auditada](configuracion-actual/) · [apéndices](apendices/).
